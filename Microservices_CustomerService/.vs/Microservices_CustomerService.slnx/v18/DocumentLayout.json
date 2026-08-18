@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MicroservicesProject\\Microservices_CustomerService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|solutionrelative:customerservice.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|solutionrelative:customerservice\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.application\\dtos\\updatecustomerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|solutionrelative:customerservice.application\\dtos\\updatecustomerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/CustomerService/True/SqlTable/dbo.Customers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|solutionrelative:customerservice.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8980A903-BFBE-58B6-AC54-D99C51A7A805}|CustomerService.Domain\\CustomerService.Domain.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8980A903-BFBE-58B6-AC54-D99C51A7A805}|CustomerService.Domain\\CustomerService.Domain.csproj|solutionrelative:customerservice.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.application\\dtos\\customerregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{377DA120-7C48-52AA-20B9-27713DAB5179}|CustomerService.Application\\CustomerService.Application.csproj|solutionrelative:customerservice.application\\dtos\\customerregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|solutionrelative:customerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|solutionrelative:customerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\rabbitmq\\rabbitmqtopology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\rabbitmq\\rabbitmqtopology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\rabbitmq\\customerregisteredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\rabbitmq\\customerregisteredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\configuration\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\configuration\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\repisitory\\repositoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\repisitory\\repositoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|d:\\microservicesproject\\microservices_customerservice\\customerservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E2AC1A0-6272-B515-350E-E4E091F5E548}|CustomerService.Infrastructure\\CustomerService.Infrastructure.csproj|solutionrelative:customerservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|D:\\MicroservicesProject\\Microservices_CustomerService\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Customers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/CustomerService/True/SqlTable/dbo.Customers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/CustomerService/True/SqlTable/dbo.Customers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-31T10:34:55.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "CustomerService.Application\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "CustomerService.Application\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T10:25:00.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-31T10:24:04.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateCustomerRequest.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\DTOs\\UpdateCustomerRequest.cs",
+              "RelativeDocumentMoniker": "CustomerService.Application\\DTOs\\UpdateCustomerRequest.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\DTOs\\UpdateCustomerRequest.cs",
+              "RelativeToolTip": "CustomerService.Application\\DTOs\\UpdateCustomerRequest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T10:21:50.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CustomerService\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CustomerService\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T10:16:10.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "CustomerService.Application\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\Services\\CustomerService.cs",
+              "RelativeToolTip": "CustomerService.Application\\Services\\CustomerService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T11:01:18.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerRegisteredEvent.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\DTOs\\CustomerRegisteredEvent.cs",
+              "RelativeDocumentMoniker": "CustomerService.Application\\DTOs\\CustomerRegisteredEvent.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Application\\DTOs\\CustomerRegisteredEvent.cs",
+              "RelativeToolTip": "CustomerService.Application\\DTOs\\CustomerRegisteredEvent.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T09:53:19.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "CustomerService.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "CustomerService.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T06:20:40.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerRegisteredConsumer.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\RabbitMq\\CustomerRegisteredConsumer.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\RabbitMq\\CustomerRegisteredConsumer.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\RabbitMq\\CustomerRegisteredConsumer.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\RabbitMq\\CustomerRegisteredConsumer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T09:32:10.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RepositoryService.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Repisitory\\RepositoryService.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\Repisitory\\RepositoryService.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Repisitory\\RepositoryService.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\Repisitory\\RepositoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T07:45:14.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RabbitMqSettings.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Configuration\\RabbitMqSettings.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\Configuration\\RabbitMqSettings.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Configuration\\RabbitMqSettings.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\Configuration\\RabbitMqSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAywA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T09:34:10.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerService\\Program.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\Program.cs",
+              "RelativeToolTip": "CustomerService\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwD4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:57:18.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\appsettings.json",
+              "RelativeDocumentMoniker": "CustomerService\\appsettings.json",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService\\appsettings.json",
+              "RelativeToolTip": "CustomerService\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T06:14:23.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RabbitMQTopology.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\RabbitMq\\RabbitMQTopology.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\RabbitMq\\RabbitMQTopology.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\RabbitMq\\RabbitMQTopology.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\RabbitMq\\RabbitMQTopology.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAtwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T10:35:46.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T07:44:16.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CustomerService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\MicroservicesProject\\Microservices_CustomerService\\CustomerService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CustomerService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T06:16:58.225Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

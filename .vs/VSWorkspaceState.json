@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Microservices_CustomerService",
+    "\\Microservices_CustomerService\\CustomerService.Application",
+    "\\Microservices_CustomerService\\CustomerService.Application\\Services",
+    "\\Microservices_IdentityService"
+  ],
+  "SelectedNode": "\\Microservices_CustomerService\\CustomerService.Application\\Services\\CustomerService.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,38 @@
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.deps.json
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.runtimeconfig.json
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.dll
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.pdb
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Application.dll
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Domain.dll
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Application.pdb
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Domain.pdb
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.csproj.AssemblyReference.cache
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.AssemblyInfoInputs.cache
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.AssemblyInfo.cs
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.csproj.CoreCompileInputs.cache
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\Identity.1C9B4358.Up2Date
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.dll
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\refint\IdentityService.Infrastructure.dll
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.pdb
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.genruntimeconfig.cache
+D:\DOTNET Installation\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\ref\IdentityService.Infrastructure.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.deps.json
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.runtimeconfig.json
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Infrastructure.pdb
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Application.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Domain.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Application.pdb
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\bin\Debug\net10.0\IdentityService.Domain.pdb
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.csproj.AssemblyReference.cache
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.AssemblyInfoInputs.cache
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.AssemblyInfo.cs
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.csproj.CoreCompileInputs.cache
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\Identity.1C9B4358.Up2Date
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\refint\IdentityService.Infrastructure.dll
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.pdb
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\IdentityService.Infrastructure.genruntimeconfig.cache
+D:\MicroservicesProject\Microservices_IdentityService\IdentityService.Infrastructure\obj\Debug\net10.0\ref\IdentityService.Infrastructure.dll

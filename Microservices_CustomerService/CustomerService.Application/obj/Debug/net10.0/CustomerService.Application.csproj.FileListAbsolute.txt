@@ -1,0 +1,15 @@
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\bin\Debug\net10.0\CustomerService.Application.deps.json
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\bin\Debug\net10.0\CustomerService.Application.dll
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\bin\Debug\net10.0\CustomerService.Application.pdb
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\bin\Debug\net10.0\CustomerService.Domain.dll
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\bin\Debug\net10.0\CustomerService.Domain.pdb
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.csproj.AssemblyReference.cache
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.AssemblyInfoInputs.cache
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.AssemblyInfo.cs
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.csproj.CoreCompileInputs.cache
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\Customer.5E348D38.Up2Date
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.dll
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\refint\CustomerService.Application.dll
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\CustomerService.Application.pdb
+D:\MicroservicesProject\Microservices_CustomerService\CustomerService.Application\obj\Debug\net10.0\ref\CustomerService.Application.dll
